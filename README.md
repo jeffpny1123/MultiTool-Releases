@@ -362,14 +362,18 @@ This repository only hosts release files; the source code is private.
 - **Drafting** (first version): 2D drafting with lines, polylines, circles, arcs, text and dimensions; layers, object snap and a command line (L, C, M, TR…); move, copy, rotate, mirror, offset, trim, extend and fillet. Opens and saves DXF, exports SVG / PNG and prints to scale. Written from scratch, no third-party libraries.
   **繪圖**（初版）：2D 製圖，支援直線、聚合線、圓、弧、文字及尺寸標註；圖層、物件捕捉及指令列（L、C、M、TR…）；移動、複製、旋轉、鏡射、偏移、修剪、延伸、圓角。可開啟及儲存 DXF，匯出 SVG／PNG，按比例列印。全部自行編寫，沒有使用第三方程式庫。
 
-**Remote Desktop (beta) 遠端桌面（測試版）** — built in, no extra program / 內置，無須額外程式
+**Remote Desktop 遠端桌面** — the Rabi Remote engine, built in / 內置 Rabi Remote 引擎，無須額外程式
 
-- Connect with an ID and password to control another PC running Rabi Toolkit, or let someone connect to yours. End-to-end encrypted (ECDH P-256 key exchange, password-authenticated, AES-GCM).
-  以 ID 及密碼連接另一部執行 Rabi Toolkit 的電腦並遠端控制，或讓別人連入你的電腦；全程端對端加密（ECDH P-256 交換金鑰、密碼驗證、AES-GCM）。
-- There is no relay server: the host PC must be reachable directly (same LAN, or a public IP / UPnP). It does **not** work when the host is behind CGNAT, mobile data or most public Wi-Fi; a VPN such as Tailscale works around this.
-  沒有中轉伺服器：被控電腦必須可直接連線（同一區網，或有公共 IP／UPnP）。被控電腦使用 CGNAT、流動數據或大部分公共 Wi-Fi 時**無法連線**，可改用 Tailscale 等 VPN。
-- Security: the fixed password needs at least 12 characters with letters and numbers; 5 wrong passwords lock connections for 30 minutes; you get a Windows notification when someone connects, and a red frame surrounds the screen while it is being controlled.
-  安全：固定密碼最少 12 個字元並須包含英文字母及數字；連續輸入錯誤 5 次會鎖定 30 分鐘；有人連入時會彈出 Windows 通知，被控期間螢幕四邊會顯示紅框。
+- Low latency: the screen is captured with DXGI and encoded to H.264 on the GPU (NVIDIA NVENC, AMD AMF or Intel QSV, otherwise Windows' own encoder); the viewer decodes it in hardware. Video goes over UDP with Reed-Solomon error correction (smooth on long, lossy links), and the bitrate and resolution follow your connection automatically.
+  低延遲：以 DXGI 擷取畫面，再用 GPU 編碼成 H.264（NVIDIA NVENC、AMD AMF 或 Intel QSV，沒有則用 Windows 內置編碼器）；觀看端以硬件解碼。畫面經 UDP 傳送並附 Reed-Solomon 糾錯（長途、會掉包的網絡亦流暢），位元率及解析度會按網速自動調整。
+- Connect over Tailscale: online PCs are listed, one click to connect; or stream a single program with "Choose window…". Sound comes with the picture, and the host's cursor shape is shown with no lag. Works both ways with Rabi Remote (same protocol, port 47900).
+  經 Tailscale 連線：自動列出在線電腦，一按即可連線；亦可用「選擇視窗…」只串流單一程式。聲音隨畫面傳送，並以對方的游標形狀顯示、零延遲。可與 Rabi Remote 互相連線（相同通訊協定，連接埠 47900）。
+- Toolbar: picture quality, 30 / 60 fps, volume, Chinese / English input switch, full screen, clipboard sync, sending and fetching files, lock the PC, Task Manager. Win key and Alt+Tab go to the other PC.
+  工具列：畫質、30／60 fps、音量、中英輸入切換、全螢幕、剪貼簿同步、傳送及取回檔案、鎖定電腦、工作管理員。Win 鍵及 Alt+Tab 會傳送至對方電腦。
+- Without Tailscale: connect by ID with a one-time password (asks for your permission) or a fixed password, end-to-end encrypted (ECDH P-256, AES-GCM). There is no relay server, so this needs the host to be reachable directly.
+  無須 Tailscale：以 ID 及一次性密碼（每次詢問是否允許）或固定密碼連線，全程端對端加密（ECDH P-256、AES-GCM）。沒有中轉伺服器，被控電腦須可直接連線。
+- Security: 5 wrong passwords lock that address for 30 minutes; you get a Windows notification when someone connects, and a red frame with a Disconnect button surrounds the screen while it is being controlled.
+  安全：連續輸入錯誤密碼 5 次會鎖定該位址 30 分鐘；有人連入時會彈出 Windows 通知，被控期間螢幕四邊會顯示紅框及「中斷」按鈕。
 
 **Game Servers 遊戲伺服器** — host dedicated servers with Valve's SteamCMD / 使用 Valve 官方 SteamCMD 架設專用伺服器
 
@@ -456,6 +460,12 @@ This repository only hosts release files; the source code is private.
 ---
 
 ## Changelog 更新紀錄
+
+### v0.3.1
+- **New: Remote Desktop with the Rabi Remote engine** — replaces the old Remote Desktop: GPU H.264 encoding, video over UDP with error correction, automatic bitrate and resolution, sound, single-window streaming, clipboard sync and file transfer. Connect over Tailscale, or by ID without it; works both ways with Rabi Remote.
+  **新增：遠端桌面改用 Rabi Remote 引擎**——取代舊版遠端桌面：GPU H.264 編碼、經 UDP 傳送並附糾錯、自動調整位元率及解析度、聲音、單一視窗串流、剪貼簿同步及傳送檔案。經 Tailscale 連線，或無須 Tailscale 以 ID 連線；可與 Rabi Remote 互相連線。
+- **New: Pop-up guard for scripts** — scripts running in the foreground on a chosen window pause when something covers that window, then switch back to it after 10 seconds.
+  **新增：腳本防彈窗模式**——於指定視窗前景執行的腳本，在視窗被遮住時會暫停，10 秒後自動切換回該視窗再繼續。
 
 ### v0.3.0
 - **New: AI chat is the main screen** — Rabi Toolkit opens on a new chat. The sidebar has New chat, Scheduled and the Tool library at the top, your chat history (grouped by project folder or by tool) and a foldable "All tools" list; right-click a tool to pin it so it stays visible when the list is folded. Settings is at the bottom under the language.
