@@ -466,6 +466,8 @@ This repository only hosts release files; the source code is private.
 ### v0.3.2
 - **New: Email label rules** — make a label and have matching mail (by sender, recipient, subject or words) filed into it automatically while staying in the inbox. Gmail accounts can create a real Gmail filter so sorting works even with the toolkit closed.
   **新增：電子郵件分組規則**——建立分組，按寄件人、收件人、主旨或字詞自動放入符合的郵件，收件匣照樣看得到。Gmail 帳戶可建立真正的 Gmail 篩選器，工具箱關閉時亦會分類。
+- **Fixed: Remote Desktop clipboard sync** — text copied on your PC now pastes in the stream even after leaving the Remote Desktop page, and pasting right after copying no longer pastes the old text. Copy and paste inside the stream no longer fail now and then.
+  **修正：遠端桌面剪貼簿同步**——離開遠端桌面頁面後，在本機複製的文字仍可在串流畫面貼上；複製後立即貼上不會再貼出舊內容；串流畫面內複製、貼上亦不會間中失敗。
 
 ### v0.3.1
 - **New: Remote Desktop with the Rabi Remote engine** — replaces the old Remote Desktop: GPU H.264 encoding, video over UDP with error correction, automatic bitrate and resolution, sound, single-window streaming, clipboard sync and file transfer. Connect over Tailscale, or by ID without it; works both ways with Rabi Remote.
