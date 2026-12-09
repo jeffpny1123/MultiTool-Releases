@@ -131,6 +131,8 @@ This repository only hosts release files; the source code is private.
   **AI**：摘要郵件、將收件匣分為需要處理／稍後再看／廣告、草擬回覆，或代為撰寫郵件。
 - **AI watch** (✦ AI 監聽): the AI reads each new email and notifies you (Windows notification, and Discord if set up in Settings → Notifications) when it matches a topic you set.
   **AI 監聽**：AI 閱讀每封新郵件，與你設定的主題相關時通知你（Windows 通知；已在「設定 → 通知」設定 Discord 則一併通知）。
+- **Label rules** (＋ 新增分組規則): make a new label and have mail from a sender, to an address, or with a subject or words filed into it automatically; it stays in the inbox too. Existing matching mail can be added at once. On Gmail you can also create a real Gmail filter (sign in to Google once), so mail is sorted even when the toolkit is closed; other accounts are sorted by the toolkit when it checks for mail. Right-click an email for "New label rule for this sender", or right-click a label to edit or delete its rule.
+  **分組規則**（＋ 新增分組規則）：建立新分組，按寄件人、收件人、主旨或字詞自動放入郵件，收件匣照樣看得到；可一併放入現有符合的郵件。Gmail 帳戶可同時建立真正的 Gmail 篩選器（需登入 Google 一次），工具箱關閉時亦會分類；其他帳戶由工具箱檢查郵件時分類。於郵件按右鍵可「為此寄件人新增分組規則」，於分組按右鍵可修改或刪除規則。
 - Replies don't include earlier messages unless you tick **Include original** (added in Gmail's quote style); paste images straight into the message with Ctrl+V.
   回覆預設不附上之前的紀錄，勾選**附上原文**才會以 Gmail 引用格式加入；圖片可按 Ctrl+V 直接貼入內文。
 
@@ -460,6 +462,10 @@ This repository only hosts release files; the source code is private.
 ---
 
 ## Changelog 更新紀錄
+
+### v0.3.2
+- **New: Email label rules** — make a label and have matching mail (by sender, recipient, subject or words) filed into it automatically while staying in the inbox. Gmail accounts can create a real Gmail filter so sorting works even with the toolkit closed.
+  **新增：電子郵件分組規則**——建立分組，按寄件人、收件人、主旨或字詞自動放入符合的郵件，收件匣照樣看得到。Gmail 帳戶可建立真正的 Gmail 篩選器，工具箱關閉時亦會分類。
 
 ### v0.3.1
 - **New: Remote Desktop with the Rabi Remote engine** — replaces the old Remote Desktop: GPU H.264 encoding, video over UDP with error correction, automatic bitrate and resolution, sound, single-window streaming, clipboard sync and file transfer. Connect over Tailscale, or by ID without it; works both ways with Rabi Remote.
