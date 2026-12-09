@@ -368,10 +368,10 @@ This repository only hosts release files; the source code is private.
 
 - Low latency: the screen is captured with DXGI and encoded to H.264 on the GPU (NVIDIA NVENC, AMD AMF or Intel QSV, otherwise Windows' own encoder); the viewer decodes it in hardware. Video goes over UDP with Reed-Solomon error correction (smooth on long, lossy links), and the bitrate and resolution follow your connection automatically.
   低延遲：以 DXGI 擷取畫面，再用 GPU 編碼成 H.264（NVIDIA NVENC、AMD AMF 或 Intel QSV，沒有則用 Windows 內置編碼器）；觀看端以硬件解碼。畫面經 UDP 傳送並附 Reed-Solomon 糾錯（長途、會掉包的網絡亦流暢），位元率及解析度會按網速自動調整。
-- Connect over Tailscale: online PCs are listed, one click to connect; or stream a single program with "Choose window…". Sound comes with the picture, and the host's cursor shape is shown with no lag. Works both ways with Rabi Remote (same protocol, port 47900).
-  經 Tailscale 連線：自動列出在線電腦，一按即可連線；亦可用「選擇視窗…」只串流單一程式。聲音隨畫面傳送，並以對方的游標形狀顯示、零延遲。可與 Rabi Remote 互相連線（相同通訊協定，連接埠 47900）。
-- Toolbar: picture quality, 30 / 60 fps, volume, Chinese / English input switch, full screen, clipboard sync, sending and fetching files, lock the PC, Task Manager. Win key and Alt+Tab go to the other PC.
-  工具列：畫質、30／60 fps、音量、中英輸入切換、全螢幕、剪貼簿同步、傳送及取回檔案、鎖定電腦、工作管理員。Win 鍵及 Alt+Tab 會傳送至對方電腦。
+- Two tabs, Tailscale and Basic, each with this PC's address and password on the left and the computers to connect to on the right. Connect over Tailscale: online PCs are listed, one click to connect; or stream a single program with "Choose window…". Sound comes with the picture, and the host's cursor shape is shown with no lag. Works both ways with Rabi Remote (same protocol, port 47900).
+  分為「Tailscale 版」及「基本版」兩頁，左邊為此電腦的地址及密碼，右邊為可連線的電腦。經 Tailscale 連線：自動列出在線電腦，一按即可連線；亦可用「選擇視窗…」只串流單一程式。聲音隨畫面傳送，並以對方的游標形狀顯示、零延遲。可與 Rabi Remote 互相連線（相同通訊協定，連接埠 47900）。
+- Toolbar: picture quality, 30 / 60 fps, volume, Chinese / English input switch, full screen, switch screen, switch program, clipboard sync, sending and fetching files, lock the PC, Task Manager. Win key and Alt+Tab go to the other PC.
+  工具列：畫質、30／60 fps、音量、中英輸入切換、全螢幕、切換螢幕、切換程式、剪貼簿同步、傳送及取回檔案、鎖定電腦、工作管理員。Win 鍵及 Alt+Tab 會傳送至對方電腦。
 - Without Tailscale: connect by ID with a one-time password (asks for your permission) or a fixed password, end-to-end encrypted (ECDH P-256, AES-GCM). There is no relay server, so this needs the host to be reachable directly.
   無須 Tailscale：以 ID 及一次性密碼（每次詢問是否允許）或固定密碼連線，全程端對端加密（ECDH P-256、AES-GCM）。沒有中轉伺服器，被控電腦須可直接連線。
 - Security: 5 wrong passwords lock that address for 30 minutes; you get a Windows notification when someone connects, and a red frame with a Disconnect button surrounds the screen while it is being controlled.
@@ -462,6 +462,14 @@ This repository only hosts release files; the source code is private.
 ---
 
 ## Changelog 更新紀錄
+
+### v0.3.3
+- **New: Remote Desktop switch screen and program** — the toolbar can switch to another of the remote PC's screens, or to another program (or back to the whole screen), without reconnecting by hand.
+  **新增：遠端桌面切換螢幕及程式**——工具列可切換至對方另一個螢幕，或改為串流另一個程式（或返回整個螢幕），無須手動重新連線。
+- **Changed: Remote Desktop page** — split into a Tailscale tab and a Basic tab: this PC's address and password on the left with a box to connect to others, and the computers on Tailscale and saved computers on the right. Click a computer to connect straight away; if no password is saved, a small box asks for it.
+  **變更：遠端桌面頁面**——分為「Tailscale 版」及「基本版」：左邊為此電腦的地址、密碼及連線到其他電腦，右邊為 Tailscale 上的電腦及已儲存的電腦。按電腦即可直接連線；未儲存密碼時會彈出小視窗詢問。
+- **Fixed: Remote Desktop input method** — when streaming a single program, the input method's candidate list is no longer cut off when it pops up outside the program's window.
+  **修正：遠端桌面輸入法**——串流單一程式時，輸入法的選字框彈出至程式視窗以外亦不會再被截去。
 
 ### v0.3.2
 - **New: Email label rules** — make a label and have matching mail (by sender, recipient, subject or words) filed into it automatically while staying in the inbox. Gmail accounts can create a real Gmail filter so sorting works even with the toolkit closed.
