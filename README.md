@@ -90,8 +90,8 @@ This repository only hosts release files; the source code is private.
   **⏰ 定時／通知**（修改頁頂部）：可設定**每日指定時間**（可揀星期幾）自動開始、**開啟 Rabi Toolkit 時自動開始**，以及**完成或出錯時通知**（Windows + Discord）。腳本列表每個腳本的 **⏰** 按鈕亦可設定，並會顯示定時及下次開始的日期和時間。
 - Scripts are validated before running (missing images, unset keys, empty loops, etc.).
   執行前會自動檢查腳本（例如缺少圖片、未設定按鍵、空白循環等）。
-- **Auto update** checks GitHub Releases on startup and, when a new version is out, downloads it, replaces the program and restarts automatically — no prompt. If it fails (e.g. offline), Rabi Toolkit keeps working and tries again next launch.
-  **自動更新**：啟動時檢查 GitHub Releases，有新版本會自動下載、替換程式並重新開啟，無須確認。更新失敗（例如沒有網絡）時仍可照常使用，下次開啟時再試。
+- **Auto update** checks GitHub Releases on startup and every 30 minutes. On startup a new version is downloaded and installed and the app restarts, without asking; while you're using it, you're told first so you can save. Rabi Toolkit must be on the latest version: if it can't reach GitHub, a "Couldn't check the version" box offers only Retry or Exit.
+  **自動更新**：啟動時及每 30 分鐘檢查 GitHub Releases。啟動時有新版本會自動下載、替換並重新開啟，無須確認；使用期間發現新版會先通知，讓你先儲存。必須使用最新版本：無法連線至 GitHub 時會顯示「無法檢查版本」，只可選擇「重試」或「離開」。
 
 **Script library 腳本庫** — share scripts peer-to-peer, no server / 點對點分享腳本，無須伺服器
 
@@ -462,6 +462,10 @@ This repository only hosts release files; the source code is private.
 ---
 
 ## Changelog 更新紀錄
+
+### v0.3.4
+- **Changed: Update check** — Rabi Toolkit now also checks for updates every 30 minutes while it's open. If it can't reach GitHub, a "Couldn't check the version" box offers only Retry or Exit (closes the app). A new version found while you're using it asks you to update now or exit, so you can save first.
+  **變更：檢查更新**——拉比工具箱開啟期間每 30 分鐘亦會檢查更新。無法連線至 GitHub 時會顯示「無法檢查版本」，只可選擇「重試」或「離開」（關閉程式）。使用期間發現新版本時會詢問「立即更新」或「離開」，讓你先儲存。
 
 ### v0.3.3
 - **New: Remote Desktop switch screen and program** — the toolbar can switch to another of the remote PC's screens, or to another program (or back to the whole screen), without reconnecting by hand.
