@@ -463,6 +463,16 @@ This repository only hosts release files; the source code is private.
 
 ## Changelog 更新紀錄
 
+### v0.3.5
+- **New: Remote Desktop image copy and paste** — with clipboard sync on, copied images now go both ways between your PC and the stream (both sides need Rabi Toolkit; text is sent first when both are copied).
+  **新增：遠端桌面複製貼上圖片**——開啟剪貼簿同步後，複製的圖片可在本機及串流畫面之間雙向貼上（兩邊都需使用拉比工具箱；同時複製文字及圖片時會先傳送文字）。
+- **New: Screenshot current program** — a toolbar button captures the streamed program (or the remote PC's front program when streaming the whole screen) to the remote clipboard, so Ctrl+V in the stream pastes it.
+  **新增：截圖當前程式**——工具列按鈕會截取串流中的程式（串流整個螢幕時為對方最前面的程式）並放入對方剪貼簿，在串流畫面按 Ctrl+V 即可貼上。
+- **Changed: AI chat progress** — work in progress shows as a "Plan" card with ticked, current and pending steps, plus a status line with the current action and elapsed time.
+  **變更：AI 對話進度**——進行中的工作會以「工作計劃」卡顯示已完成、進行中及未開始的步驟，下方另有狀態列顯示目前動作及已用時間。
+- **Fixed: Remote Desktop page** — long computer names in the Tailscale list no longer push the Connect buttons out of the card.
+  **修正：遠端桌面頁面**——Tailscale 清單中的電腦名稱過長時，「連線」按鈕不會再超出卡片。
+
 ### v0.3.4
 - **Changed: Update check** — Rabi Toolkit now also checks for updates every 30 minutes while it's open. If it can't reach GitHub, a "Couldn't check the version" box offers only Retry or Exit (closes the app). A new version found while you're using it asks you to update now or exit, so you can save first.
   **變更：檢查更新**——拉比工具箱開啟期間每 30 分鐘亦會檢查更新。無法連線至 GitHub 時會顯示「無法檢查版本」，只可選擇「重試」或「離開」（關閉程式）。使用期間發現新版本時會詢問「立即更新」或「離開」，讓你先儲存。
