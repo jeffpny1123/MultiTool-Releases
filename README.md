@@ -463,6 +463,14 @@ This repository only hosts release files; the source code is private.
 
 ## Changelog 更新紀錄
 
+### v0.3.11
+- **New: Child desktop program launcher** — "Open program…" at the top of the child desktop window searches your Start menu and desktop programs (Windows search doesn't work inside a child desktop) or any program file, and opens it inside; "Task Manager" opens Task Manager inside.
+  **新增：子桌面開程式**——子桌面視窗頂部的「開程式…」可搜尋開始功能表及桌面的程式（子桌面內無法使用 Windows 搜尋）或選擇任何程式檔，並在子桌面內開啟；「工作管理員」可在子桌面內開啟工作管理員。
+- **New: Child desktop graphics card and 60 fps** — when opening the child desktop you can let it draw with your graphics card and show up to 60 frames per second (the Windows Remote Desktop limit); needs administrator rights once.
+  **新增：子桌面使用顯示卡及 60 fps**——開啟子桌面時可讓其使用顯示卡繪圖，畫面最高每秒 60 格（Windows 遠端桌面上限）；只需一次管理員權限。
+- **Changed: Child desktop hints** — ticking "Child desktop" on a script that uses a program reminds you to open that program inside the child desktop; starting without it open shows a clear message instead of "steps not set up".
+  **變更：子桌面提示**——為已選擇程式的腳本剔選「子桌面」時，會提示須在子桌面內開啟該程式；未開啟就開始時會清楚說明，不再顯示「步驟未設定好」。
+
 ### v0.3.10
 - **Changed: Remote Desktop connect window** — "Connect" on the right-hand computer list now opens a small window (with the password box if none is saved) to choose Connect, Single window, View only or File transfer, instead of a drop-down menu.
   **變更：遠端桌面連線視窗**——右邊電腦清單的「連線」改為彈出小視窗（未儲存密碼時一併輸入密碼），選擇「直接連線」、「獨立視窗」、「僅觀看」或「檔案傳輸」，不再使用下拉式選單。
