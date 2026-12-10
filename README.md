@@ -463,6 +463,12 @@ This repository only hosts release files; the source code is private.
 
 ## Changelog 更新紀錄
 
+### v0.3.20
+- **New: Fix white screen in web-UI apps (child desktop)** — a new "Fix white screen in web-UI apps" tick on the child desktop toolbar (on by default). Apps opened with "Open app…" are checked automatically: Electron / Chromium-based apps (such as many game launchers) draw their UI without the GPU so they no longer show a blank white window; the game itself still uses the GPU. Untick it to open every app normally.
+  **新增：網頁介面程式防白屏（子桌面）**——子桌面工具列新增「網頁介面程式防白屏」剔選（預設開啟）。用「開程式…」開啟的程式會自動檢查：Electron / Chromium 類程式（例如許多遊戲啟動器）的介面改為不用顯示卡繪製，不會再整個白屏；遊戲本身仍使用顯示卡。取消剔選即照原本方式開啟。
+- **Fixed: Child desktop error boxes hidden instantly** — startup error boxes from built-in Windows apps are now hidden the moment they appear instead of after a short delay, and which program raised each one is logged to data/childdesk-dialogs.log.
+  **修正：子桌面錯誤視窗即時隱藏**——Windows 內置程式的開機錯誤視窗改為一出現就立即隱藏並關閉，不再停留約半秒；每個錯誤由哪個程式彈出會記錄於 data/childdesk-dialogs.log。
+
 ### v0.3.19
 - **Fixed: Child desktop startup errors no longer keep coming back** — when a built-in Windows app (under Windows\SystemApps) shows an error in the child desktop, it is remembered; on later sign-ins it is closed inside the child desktop as soon as it appears, before it can show the error. Only that app inside the child desktop is affected, nothing outside. Remaining error boxes are also closed faster.
   **修正：子桌面開機錯誤不再反覆出現**——子桌面內的 Windows 內置程式（Windows\SystemApps）出錯一次後會被記下，之後登入時一出現就會在子桌面內立即關閉，趕在顯示錯誤之前；只影響子桌面內的該程式，外面不受影響。其餘錯誤視窗亦會更快關閉。
