@@ -463,6 +463,12 @@ This repository only hosts release files; the source code is private.
 
 ## Changelog 更新紀錄
 
+### v0.3.14
+- **Changed: Child desktop always runs as administrator** — opening the child desktop sets this up automatically (approve the Windows prompt once) instead of asking; Rabi Toolkit outside still runs normally, so dragging files in keeps working. The top of the child desktop window shows whether it has administrator rights, and programs that need them give a clear message when it doesn't.
+  **變更：子桌面一律以管理員權限執行**——開啟子桌面時會自動設定（批准一次 Windows 確認即可），不再詢問；外面的拉比工具箱照舊以一般權限執行，拖放檔案不受影響。子桌面視窗頂部會顯示是否有管理員權限，沒有時開啟需要管理員權限的程式會清楚說明。
+- **Changed: Closing the child desktop signs it out** — closing the child desktop window, pressing "Sign out" or closing Rabi Toolkit now signs the child desktop out, closing the programs and scripts inside it.
+  **變更：關閉子桌面即登出**——關閉子桌面視窗、按「登出子桌面」或關閉拉比工具箱，都會登出子桌面，其中的程式及腳本會全部關閉。
+
 ### v0.3.13
 - **New: Child desktop runs as administrator** — when setting up the child desktop you can let Rabi Toolkit inside it run as administrator (through a sign-in scheduled task), so "Open program…" can open Steam and games that need admin rights; the child desktop can't show the Windows permission prompt itself.
   **新增：子桌面以管理員權限執行**——設定子桌面時可讓其中的拉比工具箱以管理員權限執行（透過登入時的排程工作），「開程式…」即可開啟 Steam 及需要管理員權限的遊戲；子桌面本身無法顯示 Windows 權限確認。
