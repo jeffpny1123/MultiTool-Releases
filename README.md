@@ -463,6 +463,16 @@ This repository only hosts release files; the source code is private.
 
 ## Changelog 更新紀錄
 
+### v0.3.9
+- **Changed: Remote Desktop computer list** — each computer on the right now has a single "Connect" button with a menu: Connect, Single window, View only and File transfer. The "Full screen" and "View only" ticks on the left only apply to "Connect to another computer".
+  **變更：遠端桌面電腦清單**——右邊每部電腦改為一個「連線」掣，按下可選「直接連線」、「獨立視窗」、「僅觀看」及「檔案傳輸」。左邊的「全螢幕」及「僅觀看」只套用於「連線到其他電腦」。
+- **New: Remote Desktop file transfer** — send files to another computer (drag them in or pick them) and get the files copied on it, without opening its screen.
+  **新增：遠端桌面檔案傳輸**——無須開啟畫面即可傳送檔案給對方（拖放或選擇檔案），以及取得對方已複製的檔案。
+- **Changed: Remote Desktop toolbar** — when streaming a single program there is a "Whole screen" button; in view only, the lock and Task Manager buttons are hidden.
+  **變更：遠端桌面工具列**——串流單一程式時新增「成個螢幕」按鈕；僅觀看時隱藏鎖定及工作管理員按鈕。
+- **Changed: Child desktop** — the top of the child desktop window shows how to get your mouse and keyboard back (your stop hotkey, Alt+Tab or Ctrl+Alt+Del).
+  **變更：子桌面**——子桌面視窗頂部顯示如何取回滑鼠及鍵盤（停止快捷鍵、Alt+Tab 或 Ctrl+Alt+Del）。
+
 ### v0.3.8
 - **New: Child desktop for scripts** — tick "Child desktop" on a script in My Scripts to run it in a Windows child session: it has its own mouse and keyboard, so you can keep using your PC while it runs, and it works with programs that don't accept background clicks. Only one script can use the child desktop at a time; ticking one unticks the others. Open programs inside it from the script's window button ("Open child desktop"). Needs Windows 10 / 11 Pro or Enterprise; the first time asks to turn the feature on (admin) and sign in with your Windows password.
   **新增：腳本子桌面**——在「我的腳本」為腳本剔選「子桌面」，即可在 Windows 子工作階段中執行：子桌面有自己的滑鼠及鍵盤，執行期間你可照常使用電腦，不支援背景點擊的程式亦適用。同一時間只可有一個腳本使用子桌面，剔選一個會取消其他。可於腳本的視窗按鈕選「開子桌面」，在其中開啟程式。需要 Windows 10 / 11 專業版或企業版；第一次使用須開啟此功能（管理員權限）並以 Windows 密碼登入。
