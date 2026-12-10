@@ -463,6 +463,10 @@ This repository only hosts release files; the source code is private.
 
 ## Changelog 更新紀錄
 
+### v0.3.12
+- **Fixed: Updating while the child desktop is open** — the copy of Rabi Toolkit running inside the child desktop kept the program file in use, so updating failed with "please rename RabiToolkit.update.exe by hand". It now closes before the update and starts again afterwards.
+  **修正：開著子桌面時更新**——子桌面內執行的拉比工具箱一直佔用程式檔，令自動更新失敗並要求手動改名 RabiToolkit.update.exe。現在更新前會先關閉它，更新後再自動開啟。
+
 ### v0.3.11
 - **New: Child desktop program launcher** — "Open program…" at the top of the child desktop window searches your Start menu and desktop programs (Windows search doesn't work inside a child desktop) or any program file, and opens it inside; "Task Manager" opens Task Manager inside.
   **新增：子桌面開程式**——子桌面視窗頂部的「開程式…」可搜尋開始功能表及桌面的程式（子桌面內無法使用 Windows 搜尋）或選擇任何程式檔，並在子桌面內開啟；「工作管理員」可在子桌面內開啟工作管理員。
