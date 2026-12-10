@@ -90,8 +90,8 @@ This repository only hosts release files; the source code is private.
   **⏰ 定時／通知**（修改頁頂部）：可設定**每日指定時間**（可揀星期幾）自動開始、**開啟 Rabi Toolkit 時自動開始**，以及**完成或出錯時通知**（Windows + Discord）。腳本列表每個腳本的 **⏰** 按鈕亦可設定，並會顯示定時及下次開始的日期和時間。
 - Scripts are validated before running (missing images, unset keys, empty loops, etc.).
   執行前會自動檢查腳本（例如缺少圖片、未設定按鍵、空白循環等）。
-- **Auto update** checks GitHub Releases on startup and every 30 minutes. On startup a new version is downloaded and installed and the app restarts, without asking; while you're using it, you're told first so you can save. Rabi Toolkit must be on the latest version: if it can't reach GitHub, a "Couldn't check the version" box offers only Retry or Exit.
-  **自動更新**：啟動時及每 30 分鐘檢查 GitHub Releases。啟動時有新版本會自動下載、替換並重新開啟，無須確認；使用期間發現新版會先通知，讓你先儲存。必須使用最新版本：無法連線至 GitHub 時會顯示「無法檢查版本」，只可選擇「重試」或「離開」。
+- **Auto update** checks GitHub Releases whenever Rabi Toolkit opens (including when it starts with Windows, or when you open it again while it is running). A new version is downloaded and installed and the app restarts, without asking. Rabi Toolkit must be on the latest version: if it can't reach GitHub, a "Couldn't check the version" box offers only Retry or Exit.
+  **自動更新**：每次開啟拉比工具箱時（包括開機自動啟動，以及程式已開啟時再次開啟）檢查 GitHub Releases。有新版本會自動下載、替換並重新開啟，無須確認。必須使用最新版本：無法連線至 GitHub 時會顯示「無法檢查版本」，只可選擇「重試」或「離開」。
 
 **Script library 腳本庫** — share scripts peer-to-peer, no server / 點對點分享腳本，無須伺服器
 
@@ -462,6 +462,12 @@ This repository only hosts release files; the source code is private.
 ---
 
 ## Changelog 更新紀錄
+
+### v0.3.8
+- **New: Child desktop for scripts** — tick "Child desktop" on a script in My Scripts to run it in a Windows child session: it has its own mouse and keyboard, so you can keep using your PC while it runs, and it works with programs that don't accept background clicks. Only one script can use the child desktop at a time; ticking one unticks the others. Open programs inside it from the script's window button ("Open child desktop"). Needs Windows 10 / 11 Pro or Enterprise; the first time asks to turn the feature on (admin) and sign in with your Windows password.
+  **新增：腳本子桌面**——在「我的腳本」為腳本剔選「子桌面」，即可在 Windows 子工作階段中執行：子桌面有自己的滑鼠及鍵盤，執行期間你可照常使用電腦，不支援背景點擊的程式亦適用。同一時間只可有一個腳本使用子桌面，剔選一個會取消其他。可於腳本的視窗按鈕選「開子桌面」，在其中開啟程式。需要 Windows 10 / 11 專業版或企業版；第一次使用須開啟此功能（管理員權限）並以 Windows 密碼登入。
+- **Changed: Update check** — updates are now checked when Rabi Toolkit opens (including when it starts with Windows, or when you open it again while it is running) instead of popping up every 30 minutes.
+  **變更：檢查更新**——改為開啟拉比工具箱時檢查更新（包括開機自動啟動，以及程式已開啟時再次開啟），不再每 30 分鐘彈出。
 
 ### v0.3.7
 - **Changed: 64-bit** — Rabi Toolkit is now a 64-bit program, so it is no longer limited to 4 GB of memory and long sessions no longer run out of memory. Updating from an older version switches over automatically.
