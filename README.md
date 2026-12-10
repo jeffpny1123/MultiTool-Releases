@@ -463,6 +463,10 @@ This repository only hosts release files; the source code is private.
 
 ## Changelog 更新紀錄
 
+### v0.3.18
+- **New: Two-pane file transfer** — the Remote Desktop "File transfer" window now shows this PC on the left and the remote computer on the right, each with its own folder browser (home, back, up, path box, refresh, new folder, search, sortable columns). Select files or folders and click "Send", or drag them to the other side, to copy them straight into the folder open there; folders keep their structure. Files can also be dropped from Explorer onto the remote side. A transfer list shows each job's size, progress and status, with a transfer log tab. Both computers need this version.
+  **新增：雙欄檔案傳輸**——遠端桌面「檔案傳輸」視窗改為左邊顯示此設備、右邊顯示遠端電腦，各自可瀏覽資料夾（主頁、上一頁、上一層、路徑、重新整理、新增資料夾、搜尋、可排序欄位）。選取檔案或資料夾後按「發送」，或拖到另一邊，即可直接複製到該邊開啟的資料夾，資料夾結構會保留；亦可從檔案總管拖檔案到遠端一邊。下方傳輸列表顯示每項的大小、進度及狀態，另有傳輸日誌。兩部電腦都需要更新到此版本。
+
 ### v0.3.17
 - **New: Child desktop resolution** — the child desktop toolbar has a "Resolution" button: pick a window size from 1280×720 up to 2560×1440 (sizes larger than the screen are greyed out), or Full screen, which uses the whole screen's resolution and shows the toolbar when the mouse touches the top edge. The change applies right away without signing in again, and the choice is remembered. Games inside can now pick resolutions above 1280×800.
   **新增：子桌面解析度**——子桌面工具列新增「解析度」按鈕：可選 1280×720 至 2560×1440 的視窗大小（大於螢幕的會變灰），或「全螢幕」使用整個螢幕的解析度，滑鼠移至畫面最上方時顯示工具列。即時套用，無須重新登入，並會記住設定。子桌面內的遊戲現可選用高於 1280×800 的解析度。
