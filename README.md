@@ -463,6 +463,10 @@ This repository only hosts release files; the source code is private.
 
 ## Changelog 更新紀錄
 
+### v0.3.19
+- **Fixed: Child desktop startup errors no longer keep coming back** — when a built-in Windows app (under Windows\SystemApps) shows an error in the child desktop, it is remembered; on later sign-ins it is closed inside the child desktop as soon as it appears, before it can show the error. Only that app inside the child desktop is affected, nothing outside. Remaining error boxes are also closed faster.
+  **修正：子桌面開機錯誤不再反覆出現**——子桌面內的 Windows 內置程式（Windows\SystemApps）出錯一次後會被記下，之後登入時一出現就會在子桌面內立即關閉，趕在顯示錯誤之前；只影響子桌面內的該程式，外面不受影響。其餘錯誤視窗亦會更快關閉。
+
 ### v0.3.18
 - **New: Two-pane file transfer** — the Remote Desktop "File transfer" window now shows this PC on the left and the remote computer on the right, each with its own folder browser (home, back, up, path box, refresh, new folder, search, sortable columns). Select files or folders and click "Send", or drag them to the other side, to copy them straight into the folder open there; folders keep their structure. Files can also be dropped from Explorer onto the remote side. A transfer list shows each job's size, progress and status, with a transfer log tab. Both computers need this version.
   **新增：雙欄檔案傳輸**——遠端桌面「檔案傳輸」視窗改為左邊顯示此設備、右邊顯示遠端電腦，各自可瀏覽資料夾（主頁、上一頁、上一層、路徑、重新整理、新增資料夾、搜尋、可排序欄位）。選取檔案或資料夾後按「發送」，或拖到另一邊，即可直接複製到該邊開啟的資料夾，資料夾結構會保留；亦可從檔案總管拖檔案到遠端一邊。下方傳輸列表顯示每項的大小、進度及狀態，另有傳輸日誌。兩部電腦都需要更新到此版本。
