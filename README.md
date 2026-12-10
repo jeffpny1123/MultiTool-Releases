@@ -463,6 +463,18 @@ This repository only hosts release files; the source code is private.
 
 ## Changelog 更新紀錄
 
+### v0.3.21
+- **New: Child desktop volume** — a mute button and volume slider on the child desktop toolbar control only the sound coming from the child desktop (remembered). Muting also silences the Windows error chime.
+  **新增：子桌面音量**——子桌面工具列新增靜音按鈕及音量拉桿，只控制子桌面傳出的聲音（會記住設定）；靜音後 Windows 錯誤提示聲亦聽不到。
+- **New: Input lock for the child desktop** — an "Input lock" button on the child desktop toolbar stops your mouse and keyboard from reaching the child desktop while the picture keeps updating and scripts keep running; click again to restore.
+  **新增：子桌面防誤觸**——子桌面工具列新增「防誤觸」按鈕：開啟後滑鼠及鍵盤不會影響子桌面，畫面照常更新、腳本照常執行；再按一下恢復。
+- **New: Confirm before opening the child desktop** — opening the child desktop first lists the programs that will be closed or kept from starting inside it (your startup apps and Windows apps that cannot run there); it only opens after you confirm, with a "Don't ask again" option.
+  **新增：開啟子桌面前確認**——開啟子桌面前會先列出子桌面內會自動關閉或不會啟動的程式（開機啟動程式及子桌面無法使用的 Windows 程式），確認後才開啟，可選「下次不再詢問」。
+- **Fixed: Startup apps no longer pop up outside** — signing in to the child desktop no longer makes single-instance startup apps (such as chat apps) pop up on your main desktop: they are paused in Windows startup settings while the child desktop signs in and restored automatically afterwards (with a backup, also restored after a crash).
+  **修正：開機程式不再於外面彈出**——登入子桌面時，只准開一個的開機程式（例如聊天軟件）不會再在外面彈出：子桌面登入期間會暫時於 Windows 啟動設定停用它們，登入後自動還原（先備份，閃退後亦會還原）。
+- **New: Turn off Windows AI (Settings)** — Settings has a new "Windows AI" card to turn off Click to Do, Copilot, Recall and similar features through Windows policies (settings only, no system files removed). Every value is backed up first and "Restore" puts it back exactly. Needs administrator rights; sign out or restart for it to take full effect.
+  **新增：關閉 Windows AI（設定）**——設定頁新增「Windows AI」卡，可用 Windows 原則關閉 Click to Do、Copilot、Recall 等功能（只變更設定，不刪除系統檔）；變更前逐項備份，按「還原」即完全回復。需要管理員權限，登出或重新開機後才完全生效。
+
 ### v0.3.20
 - **New: Fix white screen in web-UI apps (child desktop)** — a new "Fix white screen in web-UI apps" tick on the child desktop toolbar (on by default). Apps opened with "Open app…" are checked automatically: Electron / Chromium-based apps (such as many game launchers) draw their UI without the GPU so they no longer show a blank white window; the game itself still uses the GPU. Untick it to open every app normally.
   **新增：網頁介面程式防白屏（子桌面）**——子桌面工具列新增「網頁介面程式防白屏」剔選（預設開啟）。用「開程式…」開啟的程式會自動檢查：Electron / Chromium 類程式（例如許多遊戲啟動器）的介面改為不用顯示卡繪製，不會再整個白屏；遊戲本身仍使用顯示卡。取消剔選即照原本方式開啟。
