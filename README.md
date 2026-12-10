@@ -463,6 +463,12 @@ This repository only hosts release files; the source code is private.
 
 ## Changelog 更新紀錄
 
+### v0.3.15
+- **New: Monitor mode shows child desktop scripts** — scripts that run in the child desktop now show a live view of their program (or the whole child desktop) in Monitor mode, while the child desktop window is open.
+  **新增：監視模式顯示子桌面腳本**——在子桌面執行的腳本，於監視模式會即時顯示其程式畫面（或整個子桌面），子桌面視窗須保持開啟。
+- **Changed: Safer clicks for scripts with a chosen window** — in the foreground, a click whose position is off screen or covered by another window (such as the taskbar) is skipped with a message, instead of hitting "Show desktop" and minimising the game. Debug mode logs what is under each click.
+  **變更：已選擇視窗的腳本點擊更安全**——前景執行時，位置在螢幕外或被其他視窗（如工作列）遮住的點擊會略過並顯示原因，不會再按到「顯示桌面」令遊戲縮到工作列。Debug 模式會記錄每次點擊位置下的視窗。
+
 ### v0.3.14
 - **Changed: Child desktop always runs as administrator** — opening the child desktop sets this up automatically (approve the Windows prompt once) instead of asking; Rabi Toolkit outside still runs normally, so dragging files in keeps working. The top of the child desktop window shows whether it has administrator rights, and programs that need them give a clear message when it doesn't.
   **變更：子桌面一律以管理員權限執行**——開啟子桌面時會自動設定（批准一次 Windows 確認即可），不再詢問；外面的拉比工具箱照舊以一般權限執行，拖放檔案不受影響。子桌面視窗頂部會顯示是否有管理員權限，沒有時開啟需要管理員權限的程式會清楚說明。
