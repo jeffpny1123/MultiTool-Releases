@@ -463,6 +463,12 @@ This repository only hosts release files; the source code is private.
 
 ## Changelog 更新紀錄
 
+### v0.3.7
+- **Changed: 64-bit** — Rabi Toolkit is now a 64-bit program, so it is no longer limited to 4 GB of memory and long sessions no longer run out of memory. Updating from an older version switches over automatically.
+  **變更：64 位元**——拉比工具箱改為 64 位元程式，不再受 4 GB 記憶體限制，長時間使用亦不會再出現記憶體不足。由舊版自動更新會自動轉換。
+- **Fixed: Remote Desktop reconnecting** — after the host ended a stream (or the encoder failed to start once), new connections could fail until Rabi Toolkit was restarted; they now connect normally.
+  **修正：遠端桌面重新連線**——被控電腦中斷串流後（或編碼器一次未能啟動後），新連線可能一直失敗直至重開拉比工具箱；現在可正常連線。
+
 ### v0.3.6
 - **New: Remote Desktop view only** — tick "View only" before connecting (also works with Choose window), or switch it in the stream toolbar, to watch without your mouse and keyboard controlling the other PC.
   **新增：遠端桌面僅觀看**——連線前剔選「僅觀看」（選擇視窗亦適用），或於串流工具列切換，即可只觀看而不會以滑鼠及鍵盤控制對方電腦。
