@@ -463,6 +463,12 @@ This repository only hosts release files; the source code is private.
 
 ## Changelog 更新紀錄
 
+### v0.3.10
+- **Changed: Remote Desktop connect window** — "Connect" on the right-hand computer list now opens a small window (with the password box if none is saved) to choose Connect, Single window, View only or File transfer, instead of a drop-down menu.
+  **變更：遠端桌面連線視窗**——右邊電腦清單的「連線」改為彈出小視窗（未儲存密碼時一併輸入密碼），選擇「直接連線」、「獨立視窗」、「僅觀看」或「檔案傳輸」，不再使用下拉式選單。
+- **Changed: Choosing a window** — choosing a program to stream (Single window, Choose window, and Switch program in the stream) now shows a small window with a list; double-click or press Connect.
+  **變更：選擇視窗**——選擇要串流的程式（獨立視窗、選擇視窗及串流中的「換程式」）改為小視窗清單，雙擊或按「連線」即可。
+
 ### v0.3.9
 - **Changed: Remote Desktop computer list** — each computer on the right now has a single "Connect" button with a menu: Connect, Single window, View only and File transfer. The "Full screen" and "View only" ticks on the left only apply to "Connect to another computer".
   **變更：遠端桌面電腦清單**——右邊每部電腦改為一個「連線」掣，按下可選「直接連線」、「獨立視窗」、「僅觀看」及「檔案傳輸」。左邊的「全螢幕」及「僅觀看」只套用於「連線到其他電腦」。
