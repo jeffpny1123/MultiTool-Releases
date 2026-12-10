@@ -463,6 +463,12 @@ This repository only hosts release files; the source code is private.
 
 ## Changelog 更新紀錄
 
+### v0.3.6
+- **New: Remote Desktop view only** — tick "View only" before connecting (also works with Choose window), or switch it in the stream toolbar, to watch without your mouse and keyboard controlling the other PC.
+  **新增：遠端桌面僅觀看**——連線前剔選「僅觀看」（選擇視窗亦適用），或於串流工具列切換，即可只觀看而不會以滑鼠及鍵盤控制對方電腦。
+- **Changed: Remote Desktop defaults** — each new connection starts at 0% volume, and clipboard sync is on by default.
+  **變更：遠端桌面預設值**——每次新連線音量由 0% 開始，剪貼簿同步預設開啟。
+
 ### v0.3.5
 - **New: Remote Desktop image copy and paste** — with clipboard sync on, copied images now go both ways between your PC and the stream (both sides need Rabi Toolkit; text is sent first when both are copied).
   **新增：遠端桌面複製貼上圖片**——開啟剪貼簿同步後，複製的圖片可在本機及串流畫面之間雙向貼上（兩邊都需使用拉比工具箱；同時複製文字及圖片時會先傳送文字）。
