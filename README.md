@@ -463,6 +463,10 @@ This repository only hosts release files; the source code is private.
 
 ## Changelog 更新紀錄
 
+### v0.3.16
+- **Changed: Open child desktop button** — "Open child desktop" is now at the top of My Scripts, next to "Monitor mode", instead of in each script's window menu and edit page.
+  **變更：開子桌面按鈕**——「開子桌面」移至「我的腳本」頂部「監視模式」右邊，不再放在各腳本的視窗選單及修改頁。
+
 ### v0.3.15
 - **New: Monitor mode shows child desktop scripts** — scripts that run in the child desktop now show a live view of their program (or the whole child desktop) in Monitor mode, while the child desktop window is open.
   **新增：監視模式顯示子桌面腳本**——在子桌面執行的腳本，於監視模式會即時顯示其程式畫面（或整個子桌面），子桌面視窗須保持開啟。
