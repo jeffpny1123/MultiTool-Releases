@@ -463,6 +463,10 @@ This repository only hosts release files; the source code is private.
 
 ## Changelog 更新紀錄
 
+### v0.3.17
+- **New: Child desktop resolution** — the child desktop toolbar has a "Resolution" button: pick a window size from 1280×720 up to 2560×1440 (sizes larger than the screen are greyed out), or Full screen, which uses the whole screen's resolution and shows the toolbar when the mouse touches the top edge. The change applies right away without signing in again, and the choice is remembered. Games inside can now pick resolutions above 1280×800.
+  **新增：子桌面解析度**——子桌面工具列新增「解析度」按鈕：可選 1280×720 至 2560×1440 的視窗大小（大於螢幕的會變灰），或「全螢幕」使用整個螢幕的解析度，滑鼠移至畫面最上方時顯示工具列。即時套用，無須重新登入，並會記住設定。子桌面內的遊戲現可選用高於 1280×800 的解析度。
+
 ### v0.3.16
 - **Changed: Open child desktop button** — "Open child desktop" is now at the top of My Scripts, next to "Monitor mode", instead of in each script's window menu and edit page.
   **變更：開子桌面按鈕**——「開子桌面」移至「我的腳本」頂部「監視模式」右邊，不再放在各腳本的視窗選單及修改頁。
