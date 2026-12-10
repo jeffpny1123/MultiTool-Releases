@@ -463,6 +463,14 @@ This repository only hosts release files; the source code is private.
 
 ## Changelog 更新紀錄
 
+### v0.3.13
+- **New: Child desktop runs as administrator** — when setting up the child desktop you can let Rabi Toolkit inside it run as administrator (through a sign-in scheduled task), so "Open program…" can open Steam and games that need admin rights; the child desktop can't show the Windows permission prompt itself.
+  **新增：子桌面以管理員權限執行**——設定子桌面時可讓其中的拉比工具箱以管理員權限執行（透過登入時的排程工作），「開程式…」即可開啟 Steam 及需要管理員權限的遊戲；子桌面本身無法顯示 Windows 權限確認。
+- **Changed: Cleaner child desktop sign-in** — error boxes from Windows system apps that can't run in a child desktop (Click to Do and others) close automatically, and programs set to start with Windows are closed inside the child desktop for the first 90 seconds (programs you open with "Open program…" are kept).
+  **變更：子桌面登入更整潔**——無法在子桌面執行的 Windows 系統程式（如 Click to Do）的錯誤框會自動關閉，開機自動啟動的程式在登入後 90 秒內會在子桌面內關閉（以「開程式…」開啟的程式會保留）。
+- **Fixed: Child desktop messages** — some child desktop messages showed "\n\n" instead of line breaks.
+  **修正：子桌面提示**——部分子桌面提示顯示「\n\n」而不是換行。
+
 ### v0.3.12
 - **Fixed: Updating while the child desktop is open** — the copy of Rabi Toolkit running inside the child desktop kept the program file in use, so updating failed with "please rename RabiToolkit.update.exe by hand". It now closes before the update and starts again afterwards.
   **修正：開著子桌面時更新**——子桌面內執行的拉比工具箱一直佔用程式檔，令自動更新失敗並要求手動改名 RabiToolkit.update.exe。現在更新前會先關閉它，更新後再自動開啟。
