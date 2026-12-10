@@ -463,6 +463,12 @@ This repository only hosts release files; the source code is private.
 
 ## Changelog 更新紀錄
 
+### v0.3.22
+- **Changed: Windows AI setting also turns off Recall and Resume** — "Turn off Windows AI" in Settings now also turns off the Recall optional feature (same as unticking it in "Turn Windows features on or off"; needs a restart) and the cross-device "Resume" feature, which were still raising errors in the child desktop. "Restore" turns both back on.
+  **變更：關閉 Windows AI 加入 Recall 及「繼續」**——設定頁「關閉 Windows AI」現在亦會關閉 Recall（回顧）選用功能（等同在「開啟或關閉 Windows 功能」取消勾選，需重新開機）及跨裝置「繼續」功能，兩者之前仍會在子桌面彈出錯誤；按「還原」會重新開啟。
+- **Changed: Child desktop no longer pauses startup apps** — the pause of startup apps while the child desktop signs in has been removed (they still opened once afterwards); startup apps that start inside the child desktop are closed there as before.
+  **變更：子桌面不再暫停開機程式**——移除登入子桌面期間暫停開機程式的做法（還原後仍會開啟一次）；在子桌面內啟動的開機程式照舊會自動關閉。
+
 ### v0.3.21
 - **New: Child desktop volume** — a mute button and volume slider on the child desktop toolbar control only the sound coming from the child desktop (remembered). Muting also silences the Windows error chime.
   **新增：子桌面音量**——子桌面工具列新增靜音按鈕及音量拉桿，只控制子桌面傳出的聲音（會記住設定）；靜音後 Windows 錯誤提示聲亦聽不到。
