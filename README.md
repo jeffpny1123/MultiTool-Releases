@@ -463,6 +463,18 @@ This repository only hosts release files; the source code is private.
 
 ## Changelog 更新紀錄
 
+### v0.3.23
+- **New: Child desktop auto sign-in** — the child desktop can remember your Windows account password (encrypted by Windows and kept only on this PC; only your Windows account can decrypt it), so it signs in automatically instead of asking every time. Change or forget it with "Auto sign-in" on the toolbar.
+  **新增：子桌面自動登入**——可在子桌面記住 Windows 帳戶密碼（以 Windows 加密只存於本機，只有你的 Windows 帳戶能解密），之後開啟子桌面會自動登入，不必每次輸入；工具列「自動登入」可更改或清除密碼。
+- **New: Scalable child desktop window** — the child desktop window can be resized freely while keeping its aspect ratio, without changing the child desktop's resolution; resolutions larger than your screen can be picked and are shown scaled down.
+  **新增：子桌面視窗按比例縮放**——子桌面視窗可自由拉大縮小並保持比例，子桌面解析度不變；可選比螢幕更大的解析度，會自動縮小顯示。
+- **New: More 16:9 resolutions** — the child desktop resolution menu adds many 16:9 sizes (960×540 to 3840×2160), with 16:10 sizes in their own group.
+  **新增：更多 16:9 解析度**——子桌面解析度選單新增多個 16:9 選項（960×540 至 3840×2160），16:10 另列一組。
+- **Changed: Closing the child desktop window no longer signs out** — closing the window only disconnects; the child desktop and its apps and scripts keep running in the background and reopening reconnects instantly. It signs out only via "Sign out child desktop" or when Rabi Toolkit closes.
+  **變更：關閉子桌面視窗不再登出**——關閉子桌面視窗只會斷線，子桌面及裡面的程式、腳本在背景繼續運行，再開啟即可接回；按「登出子桌面」或關閉拉比工具箱才會登出。
+- **Fixed: Closing Rabi Toolkit also closes the child desktop** — however Rabi Toolkit is closed (including being force-ended), the child desktop signs out too, so updating or deleting the program no longer reports it as still running.
+  **修正：關閉拉比工具箱時一併關閉子桌面**——無論以任何方式關閉拉比工具箱（包括被強制結束），子桌面都會一併登出，更新或刪除程式時不會再顯示「仍在運作中」。
+
 ### v0.3.22
 - **Changed: Windows AI setting also turns off Recall and Resume** — "Turn off Windows AI" in Settings now also turns off the Recall optional feature (same as unticking it in "Turn Windows features on or off"; needs a restart) and the cross-device "Resume" feature, which were still raising errors in the child desktop. "Restore" turns both back on.
   **變更：關閉 Windows AI 加入 Recall 及「繼續」**——設定頁「關閉 Windows AI」現在亦會關閉 Recall（回顧）選用功能（等同在「開啟或關閉 Windows 功能」取消勾選，需重新開機）及跨裝置「繼續」功能，兩者之前仍會在子桌面彈出錯誤；按「還原」會重新開啟。
