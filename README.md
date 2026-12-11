@@ -463,6 +463,14 @@ This repository only hosts release files; the source code is private.
 
 ## Changelog 更新紀錄
 
+### v0.3.25
+- **New: AI Video Studio (phase 1)** — new tool (install it from the Tool Library): projects and image to video. Runs MiniMax H3 (text, first frame, first & last frame, multi-reference, with audio) and Wan 2.2 (first frame, first & last frame) on ComfyUI on this PC or another one; reference strip, prompt length, ratio, resolution, seconds, batch count and time estimate; redo, edit prompt and choose a take from the history; the job queue carries on after a restart; grab the previous segment's last frame for continuity. The home page shows your projects as cards with a cover taken from their videos or images.
+  **新增：AI 影音工作室（第一期）**——新工具（喺工具庫安裝）：專案管理同圖生影片。用本機或者另一部電腦嘅 ComfyUI 行 MiniMax H3（純文字、首幀、首尾幀、多參考，連聲）同 Wan 2.2（首幀、首尾幀）；參考素材列、提示詞字數、比例、解像度、秒數、一次出幾條、預計時間；生成記錄可以重出、改提示詞、設為採用版本；工作佇列閂程式再開會繼續；可以抽上一個片段最後一幀做連戲。首頁用卡片顯示做過嘅專案，封面取自專案入面嘅片或圖。
+- **New: Set up AI: assignments, model library, ComfyUI** — pick which AI does each job (connected AI, local ComfyUI, remote ComfyUI); the model library lists the actual Hugging Face files, sizes, licences and region limits, detects the user's GPU (including shared memory), RAM and disk, picks a suitable version automatically and resumes downloads; download ComfyUI or use an existing one, with automatic detection of a Python that has PyTorch (it never installs Python packages itself).
+  **新增：配置 AI：分工表、模型庫、ComfyUI**——每項工作揀用邊個 AI（已設定嘅 AI、本機 ComfyUI、遠端 ComfyUI）；模型庫列出 Hugging Face 上嘅實際檔案、大細、授權同地區限制，偵測用家部機嘅顯示卡（連共用記憶體）、記憶體同硬碟，自動揀合適嘅版本，下載可以續傳；可以下載 ComfyUI 或者用已有嘅，自動搵裝咗 PyTorch 嘅 Python（唔會自己裝任何 Python 套件）。
+- **Changed: Remote Desktop single app can pick Rabi Toolkit** — single-app streaming can now share Rabi Toolkit's own windows (main window, AI Video Studio, Rabi Design and so on); Remote Desktop's own windows are still left out.
+  **變更：遠端桌面單一程式可以揀拉比工具箱**——「單一程式」而家可以串流拉比工具箱自己嘅視窗（主視窗、AI 影音工作室、設計工具等）；遠端桌面自己嘅視窗照舊唔會列出。
+
 ### v0.3.24
 - **Fixed: Remote picture no longer turns green or ghosted** — on slower connections the stream automatically changes resolution, and the viewer's decoder wasn't reset, leaving a ghosted, mostly green picture until the next full frame; the decoder now resets as soon as the resolution changes.
   **修正：遠端畫面不再變綠或重影**——網絡較慢時遠端會自動改變串流解析度，之前觀看端的解碼器沒有跟著重設，畫面會重影、大半變綠，要等一段時間才回復；現在解析度一變就會即時重設解碼器。
