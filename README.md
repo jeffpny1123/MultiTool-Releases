@@ -463,6 +463,18 @@ This repository only hosts release files; the source code is private.
 
 ## Changelog 更新紀錄
 
+### v0.3.26
+- **New: AI Video Studio: Script / idea** — enter a topic, length, genre and references and the AI writes an idea and a sectioned outline with timings; write each section as scenes (setting, action, dialogue), edit by hand or have the AI revise with instructions; total and per-section lengths are shown against the target. When something upstream changes, items below are marked "Needs update" instead of being overwritten.
+  **新增：AI 影音工作室：劇本／構思**——輸入題材、片長、類型同參考作品，AI 出構思同分段大綱（每段秒數）；逐段寫劇本（場景、動作、對白），可以手動改或者叫 AI 按指示修改；顯示全片同每段預計時長，同目標片長對比。上游改咗，下游會標「需要更新」，唔會自動覆蓋。
+- **New: AI Video Studio: Characters & style** — character cards (look, personality, moves / props, voice, sheets), place cards, style and fixed prompts (style line, camera line, negative) added to every image and video; characters can have a code name that replaces the real name in anything sent to an AI.
+  **新增：AI 影音工作室：角色同風格**——角色卡（外觀、性格、招式／道具、聲線、設定圖）、場景卡、風格設定同固定提示詞（畫風句、運鏡句、負面），之後每次出圖出片自動加入；角色可以設代號，送去 AI 時自動將原名換成代號。
+- **New: AI Video Studio: Storyboard** — film-strip frames with shot number, seconds, camera move, action, dialogue, characters and place; break a script into shots automatically, add, delete, drag, duplicate and play a rough cut by timing; select frames and "Make clip" to send them to Image to video with keyframes and a per-shot prompt filled in. Export the storyboard (with images), dialogue list and all prompts.
+  **新增：AI 影音工作室：分鏡**——似傳統分鏡紙嘅菲林格：鏡號、秒數、鏡頭運動、動作、對白、出場角色、場景；可以由劇本自動拆鏡、手動加刪、拖動排序、複製、按秒數播放粗剪；揀幾格「合成片段」就送去圖生影片，自動填好關鍵幀同按鏡頭組合嘅提示詞。可以匯出分鏡表（連圖）、對白表同全部提示詞。
+- **New: AI Video Studio: Keyframes** — prompts built from the storyboard, characters, places and style; generate one, the selected ones or a batch (three test images first for you to approve); every version is kept and you choose one, or upload your own. Uses ChatGPT (with character images as references), Illustrious XL on local or remote ComfyUI, or local AI images.
+  **新增：AI 影音工作室：生成關鍵幀**——由分鏡、角色、場景同風格自動組合提示詞；單張、選中或者成批出（先出三張畀你確認風格先繼續）；保留所有版本，揀一張採用，亦可以上傳自己張圖。可以用 ChatGPT（帶角色圖做參考）、本機或遠端 ComfyUI 嘅 Illustrious XL、或者本機 AI 製圖。
+- **New: AI Video Studio: Editing & post** — lays out each clip's chosen take in storyboard order, with keyframes standing in for shots without video; trim, set length, transitions, volume and order; subtitles from the dialogue, opening and closing cards, upscaling and frame interpolation; preview and export MP4 (whole video or a range, never overwriting old files).
+  **新增：AI 影音工作室：剪接同後期**——按分鏡次序自動排好採用嘅片段，未有片嘅鏡頭用關鍵幀頂位；每段可以剪頭、改長度、轉場、調音量同次序；字幕由對白自動生成、片頭片尾字卡、放大同補幀；預覽同輸出 MP4（可以指定範圍，唔會覆蓋舊檔）。
+
 ### v0.3.25
 - **New: AI Video Studio (phase 1)** — new tool (install it from the Tool Library): projects and image to video. Runs MiniMax H3 (text, first frame, first & last frame, multi-reference, with audio) and Wan 2.2 (first frame, first & last frame) on ComfyUI on this PC or another one; reference strip, prompt length, ratio, resolution, seconds, batch count and time estimate; redo, edit prompt and choose a take from the history; the job queue carries on after a restart; grab the previous segment's last frame for continuity. The home page shows your projects as cards with a cover taken from their videos or images.
   **新增：AI 影音工作室（第一期）**——新工具（喺工具庫安裝）：專案管理同圖生影片。用本機或者另一部電腦嘅 ComfyUI 行 MiniMax H3（純文字、首幀、首尾幀、多參考，連聲）同 Wan 2.2（首幀、首尾幀）；參考素材列、提示詞字數、比例、解像度、秒數、一次出幾條、預計時間；生成記錄可以重出、改提示詞、設為採用版本；工作佇列閂程式再開會繼續；可以抽上一個片段最後一幀做連戲。首頁用卡片顯示做過嘅專案，封面取自專案入面嘅片或圖。
