@@ -463,6 +463,12 @@ This repository only hosts release files; the source code is private.
 
 ## Changelog 更新紀錄
 
+### v0.3.24
+- **Fixed: Remote picture no longer turns green or ghosted** — on slower connections the stream automatically changes resolution, and the viewer's decoder wasn't reset, leaving a ghosted, mostly green picture until the next full frame; the decoder now resets as soon as the resolution changes.
+  **修正：遠端畫面不再變綠或重影**——網絡較慢時遠端會自動改變串流解析度，之前觀看端的解碼器沒有跟著重設，畫面會重影、大半變綠，要等一段時間才回復；現在解析度一變就會即時重設解碼器。
+- **Fixed: Remote stream no longer switches resolution back and forth** — it still lowers resolution within 2 seconds when bandwidth drops, but only raises it again after bandwidth has held for 8 seconds, so a connection hovering between two levels no longer keeps switching.
+  **修正：遠端串流不再頻繁轉換解析度**——網速下降時照樣在 2 秒內降低解析度，但網速回升要穩定 8 秒才會調回，網速在兩級之間浮動時不會不停轉換。
+
 ### v0.3.23
 - **New: Child desktop auto sign-in** — the child desktop can remember your Windows account password (encrypted by Windows and kept only on this PC; only your Windows account can decrypt it), so it signs in automatically instead of asking every time. Change or forget it with "Auto sign-in" on the toolbar.
   **新增：子桌面自動登入**——可在子桌面記住 Windows 帳戶密碼（以 Windows 加密只存於本機，只有你的 Windows 帳戶能解密），之後開啟子桌面會自動登入，不必每次輸入；工具列「自動登入」可更改或清除密碼。
