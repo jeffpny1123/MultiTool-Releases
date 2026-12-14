@@ -463,6 +463,14 @@ This repository only hosts release files; the source code is private.
 
 ## Changelog 更新紀錄
 
+### v0.3.27
+- **New: AI Video Studio: Sound** — a dialogue list built from the storyboard's "Character: line" (shot, character, language, tone); generate, preview, regenerate or replace each line with your own recording, and every version is kept for you to choose. Give each character a voice: Windows text-to-speech (adjustable speed and pitch) or custom ComfyUI workflows such as CosyVoice and IndexTTS for voice cloning and tone. Narration, sound effects and music tracks can be AI-made or uploaded, start at a shot with offset, volume and looping, and the AI can suggest sounds from the storyboard. For clips that came with audio, keep the original, replace it with the voice-over or mix them. Everything is mixed in on preview and export.
+  **新增：AI 影音工作室：聲音**——由分鏡嘅「角色：對白」自動整理對白表（鏡頭、角色、語言、語氣）；逐句生成、試聽、重出，或者用自己錄音取代，每個版本都留低畀你揀。每個角色揀一把聲：Windows 讀稿（可以調語速同音調），或者自訂 ComfyUI 工作流程（例如 CosyVoice、IndexTTS）複製聲線同控制語氣。旁白、音效同背景音樂三條音軌可以 AI 生成或者上傳，由某個鏡頭開始、調延遲、音量同循環，AI 可以按分鏡建議音效同配樂。影片本身有聲嘅片段可以保留原聲、用配音取代或者混合。預覽同輸出時自動混音。
+- **New: Model library: Stable Audio Open 1.0 and ACE-Step 1.5** — sound effects and short music, and full songs with lyrics (Cantonese supported), on local or remote ComfyUI.
+  **新增：模型庫：Stable Audio Open 1.0 同 ACE-Step 1.5**——出音效同短配樂，同埋可以有歌詞嘅完整音樂（支援廣東話），用本機或者遠端 ComfyUI。
+- **Fix: Remote Desktop** — when a VPN or firewall on your PC blocks the connection, it now says so and how to fix it, instead of "An attempt was made to access a socket in a way forbidden by its access permissions".
+  **修正：遠端桌面**——連線俾本機 VPN 或者防火牆擋住時，會講清楚原因同點樣解決，唔再淨係顯示「嘗試存取通訊端被拒絕，因為存取權限不足」。
+
 ### v0.3.26
 - **New: AI Video Studio: Script / idea** — enter a topic, length, genre and references and the AI writes an idea and a sectioned outline with timings; write each section as scenes (setting, action, dialogue), edit by hand or have the AI revise with instructions; total and per-section lengths are shown against the target. When something upstream changes, items below are marked "Needs update" instead of being overwritten.
   **新增：AI 影音工作室：劇本／構思**——輸入題材、片長、類型同參考作品，AI 出構思同分段大綱（每段秒數）；逐段寫劇本（場景、動作、對白），可以手動改或者叫 AI 按指示修改；顯示全片同每段預計時長，同目標片長對比。上游改咗，下游會標「需要更新」，唔會自動覆蓋。
