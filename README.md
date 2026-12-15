@@ -463,6 +463,12 @@ This repository only hosts release files; the source code is private.
 
 ## Changelog 更新紀錄
 
+### v0.3.28
+- **New: Remote Desktop: remote support service** — install it once on the PC being controlled (Remote Desktop → Remote support service → Install, one admin approval) and admin prompts (UAC) and the lock screen can be seen and clicked during remote control instead of showing a black screen. It runs as a Windows service from Program Files, only acts while those secure screens are showing, and can be uninstalled from the same button.
+  **新增：遠端桌面：遠端支援服務**——喺被控嗰部機裝一次（遠端桌面 → 遠端支援服務 → 安裝，批准一次管理員權限），遠端控制時就睇到同撳到「系統管理員確認（UAC）」視窗同鎖機畫面，唔再黑屏。服務喺 Program Files 行，淨係喺嗰啲安全畫面出現時先會出手，同一個掣可以解除安裝。
+- **Fix: Remote Desktop** — fixed frequent "Connection timed out": the controlled PC now keeps accepting Tailscale connections after Tailscale reconnects, the PC wakes from sleep, or Tailscale was not ready at startup, and connecting waits longer on slow Tailscale routes.
+  **修正：遠端桌面**——修正經常「連線逾時」：Tailscale 重新連線、電腦瞓醒，或者開機時 Tailscale 未連好，被控機都照樣接受連線；Tailscale 路線慢時連線會等耐啲先放棄。
+
 ### v0.3.27
 - **New: AI Video Studio: Sound** — a dialogue list built from the storyboard's "Character: line" (shot, character, language, tone); generate, preview, regenerate or replace each line with your own recording, and every version is kept for you to choose. Give each character a voice: Windows text-to-speech (adjustable speed and pitch) or custom ComfyUI workflows such as CosyVoice and IndexTTS for voice cloning and tone. Narration, sound effects and music tracks can be AI-made or uploaded, start at a shot with offset, volume and looping, and the AI can suggest sounds from the storyboard. For clips that came with audio, keep the original, replace it with the voice-over or mix them. Everything is mixed in on preview and export.
   **新增：AI 影音工作室：聲音**——由分鏡嘅「角色：對白」自動整理對白表（鏡頭、角色、語言、語氣）；逐句生成、試聽、重出，或者用自己錄音取代，每個版本都留低畀你揀。每個角色揀一把聲：Windows 讀稿（可以調語速同音調），或者自訂 ComfyUI 工作流程（例如 CosyVoice、IndexTTS）複製聲線同控制語氣。旁白、音效同背景音樂三條音軌可以 AI 生成或者上傳，由某個鏡頭開始、調延遲、音量同循環，AI 可以按分鏡建議音效同配樂。影片本身有聲嘅片段可以保留原聲、用配音取代或者混合。預覽同輸出時自動混音。
