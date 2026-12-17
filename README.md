@@ -463,6 +463,14 @@ This repository only hosts release files; the source code is private.
 
 ## Changelog 更新紀錄
 
+### v0.3.29
+- **New: AI Video Studio: remove a version** — every finished, failed or cancelled generation has a Remove button; a finished video goes to the Recycle Bin, and files still used as a reference are kept.
+  **新增：AI 影音工作室：移除版本**——每個完成、失敗或者取消咗嘅生成都有「移除」掣；完成咗嘅影片會放入資源回收筒，仲俾其他版本用緊做參考嘅檔會保留。
+- **Fix: AI Video Studio: ComfyUI** — after ComfyUI stopped, "Start" and the automatic start before generating no longer fail because the log file was still in use; a stuck ComfyUI is closed before restarting, and if ComfyUI stops by itself the reason (for example a missing package or running out of memory) is shown next to the Start button.
+  **修正：AI 影音工作室：ComfyUI**——ComfyUI 停咗之後，「啟動」同生成前自動啟動唔會再因為記錄檔被佔用而失敗；卡死嘅 ComfyUI 會先閂咗再重開；ComfyUI 自己停咗會喺「啟動」旁邊顯示原因（例如欠套件或者記憶體唔夠）。
+- **Fix: AI Video Studio: model downloads** — "Paused" no longer stays on screen after you resume a download.
+  **修正：AI 影音工作室：下載模型**——續傳之後唔會再一直顯示「已暫停」。
+
 ### v0.3.28
 - **New: Remote Desktop: remote support service** — install it once on the PC being controlled (Remote Desktop → Remote support service → Install, one admin approval) and admin prompts (UAC) and the lock screen can be seen and clicked during remote control instead of showing a black screen. It runs as a Windows service from Program Files, only acts while those secure screens are showing, and can be uninstalled from the same button.
   **新增：遠端桌面：遠端支援服務**——喺被控嗰部機裝一次（遠端桌面 → 遠端支援服務 → 安裝，批准一次管理員權限），遠端控制時就睇到同撳到「系統管理員確認（UAC）」視窗同鎖機畫面，唔再黑屏。服務喺 Program Files 行，淨係喺嗰啲安全畫面出現時先會出手，同一個掣可以解除安裝。
