@@ -463,6 +463,16 @@ This repository only hosts release files; the source code is private.
 
 ## Changelog 更新紀錄
 
+### v0.3.33
+- **New: AI Video Studio: expand prompt** — a ✨ button rewrites your prompt into MiniMax H3's official prompt format (detailed English, shot by shot, with the reference pictures labelled), using the text AI you set up; you can edit the result, and undo it.
+  **新增：AI 影音工作室：擴寫提示詞**——✨ 掣用你設定好嘅文字 AI，將提示詞改寫成 MiniMax H3 官方提示詞格式（詳細英文、逐個鏡頭、標明參考圖）；結果可以改，亦可以還原。
+- **New: AI Video Studio: split into shots** — the AI splits a long fight or scene into 3–5 second shots; you check and edit them, and each becomes a new segment to generate and edit together.
+  **新增：AI 影音工作室：拆鏡頭**——AI 將一段長打鬥或者劇情拆成幾個 3–5 秒嘅鏡頭；你睇過、改完，每個變成一個新片段，逐個生成再剪埋。
+- **New: AI Video Studio: upscale 2×** — finished videos have an "Upscale 2×" button (AnimeSharpV4 in ComfyUI, about 31 MB, non-commercial licence); the sound is kept and the original version stays.
+  **新增：AI 影音工作室：放大 2×**——完成咗嘅片有「放大 2×」掣（ComfyUI 用 AnimeSharpV4，大約 31 MB，非商用授權）；聲音保留，原本嗰個版本唔會改。
+- **New: AI Video Studio: unpruned MiniMax H3** — the model library offers the unpruned bf16 (66 GB, for example a Ryzen AI Max with 96 GB set for graphics) and unpruned int8 (34 GB, NVIDIA + CUDA 13) versions of Ref2VA and FL2VA; the prompt limit is now 6000 characters, as the official prompt guide needs.
+  **新增：AI 影音工作室：未刪減 MiniMax H3**——模型庫多咗 Ref2VA 同 FL2VA 嘅未刪減 bf16（66 GB，例如 Ryzen AI Max 分 96 GB 俾顯示卡）同未刪減 int8（34 GB，NVIDIA + CUDA 13）；提示詞上限改成 6000 字，跟官方提示詞指南。
+
 ### v0.3.32
 - **Fix: AI Video Studio: broken thumbnails** — reference images, videos and generated clips show again; after the WebView2 159 update the page could no longer read files in the project folder. Generation itself was not affected.
   **修正：AI 影音工作室：死圖**——參考圖、影片同生成好嘅片又顯示得返；WebView2 更新到 159 版之後，頁面讀唔到專案資料夾入面嘅檔。生成本身冇受影響。
