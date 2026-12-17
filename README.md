@@ -472,6 +472,8 @@ This repository only hosts release files; the source code is private.
   **新增：AI 影音工作室：放大 2×**——完成咗嘅片有「放大 2×」掣（ComfyUI 用 AnimeSharpV4，大約 31 MB，非商用授權）；聲音保留，原本嗰個版本唔會改。
 - **New: AI Video Studio: unpruned MiniMax H3** — the model library offers the unpruned bf16 (66 GB, for example a Ryzen AI Max with 96 GB set for graphics) and unpruned int8 (34 GB, NVIDIA + CUDA 13) versions of Ref2VA and FL2VA; the prompt limit is now 6000 characters, as the official prompt guide needs.
   **新增：AI 影音工作室：未刪減 MiniMax H3**——模型庫多咗 Ref2VA 同 FL2VA 嘅未刪減 bf16（66 GB，例如 Ryzen AI Max 分 96 GB 俾顯示卡）同未刪減 int8（34 GB，NVIDIA + CUDA 13）；提示詞上限改成 6000 字，跟官方提示詞指南。
+- **Update: AI Video Studio: model versions** — each version shows its name, the memory it needs, and whether it runs on your computer (detected from your graphics card, memory and ComfyUI), with the reason when it can't; new "unpruned bf16 + bf16 text encoder" version, the most faithful one.
+  **更新：AI 影音工作室：模型版本**——每個版本顯示名稱、記憶體要求，同你部機行唔行到（按偵測到嘅顯示卡、記憶體同 ComfyUI），行唔到會講原因；新增「未刪減 bf16 ＋ bf16 文字編碼」，最原汁原味。
 
 ### v0.3.32
 - **Fix: AI Video Studio: broken thumbnails** — reference images, videos and generated clips show again; after the WebView2 159 update the page could no longer read files in the project folder. Generation itself was not affected.
