@@ -463,6 +463,10 @@ This repository only hosts release files; the source code is private.
 
 ## Changelog 更新紀錄
 
+### v0.3.30
+- **Fix: AI Video Studio: collecting a finished video** — a generation that finished in ComfyUI no longer fails with "The node must be of type 'JsonObject'" while the video is being collected; a failed version that ComfyUI already made has a "Get result" button that fetches the video without generating it again.
+  **修正：AI 影音工作室：收片**——ComfyUI 已經生成好嘅影片，收片嗰陣唔會再出「The node must be of type 'JsonObject'」而失敗；ComfyUI 已經整好但收片失敗嘅版本有「取回結果」掣，唔使重新生成都攞得返條片。
+
 ### v0.3.29
 - **New: AI Video Studio: remove a version** — every finished, failed or cancelled generation has a Remove button; a finished video goes to the Recycle Bin, and files still used as a reference are kept.
   **新增：AI 影音工作室：移除版本**——每個完成、失敗或者取消咗嘅生成都有「移除」掣；完成咗嘅影片會放入資源回收筒，仲俾其他版本用緊做參考嘅檔會保留。
