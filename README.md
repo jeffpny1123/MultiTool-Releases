@@ -463,6 +463,10 @@ This repository only hosts release files; the source code is private.
 
 ## Changelog 更新紀錄
 
+### v0.3.31
+- **New: AI Video Studio: add a whole folder of references** — in Image to Video, choose "Choose a whole folder…" or drag a folder (or files) from File Explorer onto the prompt box; images, videos and sounds are added in file-name order (1, 2 … 10), and a prompt.txt in the folder fills in the prompt (it asks first if the box already has text).
+  **新增：AI 影音工作室：成個資料夾加參考素材**——圖生影片可以揀「揀成個資料夾…」，或者由檔案總管將資料夾（或者檔案）拖入提示詞框；圖、片、聲會按檔名次序（1、2…10）加入，資料夾入面嘅 prompt.txt 會填入提示詞（框入面已經有字會先問）。
+
 ### v0.3.30
 - **Fix: AI Video Studio: collecting a finished video** — a generation that finished in ComfyUI no longer fails with "The node must be of type 'JsonObject'" while the video is being collected; a failed version that ComfyUI already made has a "Get result" button that fetches the video without generating it again.
   **修正：AI 影音工作室：收片**——ComfyUI 已經生成好嘅影片，收片嗰陣唔會再出「The node must be of type 'JsonObject'」而失敗；ComfyUI 已經整好但收片失敗嘅版本有「取回結果」掣，唔使重新生成都攞得返條片。
