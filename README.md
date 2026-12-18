@@ -463,6 +463,10 @@ This repository only hosts release files; the source code is private.
 
 ## Changelog 更新紀錄
 
+### v0.3.34
+- **New: AI Video Studio: remove other versions** — in the model library, a model with more than one version downloaded has a "Remove other versions" button that keeps only the version you picked and deletes the others' files (files other models still use are kept); the version menu marks the downloaded versions with ✓.
+  **新增：AI 影音工作室：移除其他版本**——模型庫入面，下載咗幾個版本嘅模型會有「移除其他版本」掣，只留低你揀緊嗰個，其他版本嘅檔刪走（其他模型用緊嘅共用檔會留低）；版本選單會用 ✓ 標明邊幾個已經下載。
+
 ### v0.3.33
 - **New: AI Video Studio: expand prompt** — a ✨ button rewrites your prompt into MiniMax H3's official prompt format (detailed English, shot by shot, with the reference pictures labelled), using the text AI you set up; you can edit the result, and undo it.
   **新增：AI 影音工作室：擴寫提示詞**——✨ 掣用你設定好嘅文字 AI，將提示詞改寫成 MiniMax H3 官方提示詞格式（詳細英文、逐個鏡頭、標明參考圖）；結果可以改，亦可以還原。
