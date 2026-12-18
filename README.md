@@ -463,6 +463,10 @@ This repository only hosts release files; the source code is private.
 
 ## Changelog 更新紀錄
 
+### v0.3.35
+- **Update: ChatGPT (Codex) default model** — if you have never picked a version, ChatGPT now uses GPT-6.2-Astra with "low" thinking by default, for faster replies and less usage; versions and thinking levels you picked stay as they are.
+  **更新：ChatGPT（Codex）預設模型**——未揀過版本嘅話，ChatGPT 預設用 GPT-6.2-Astra、思考程度「低」，回覆快啲、慳用量；你揀過嘅版本同思考程度唔會改。
+
 ### v0.3.34
 - **New: AI Video Studio: remove other versions** — in the model library, a model with more than one version downloaded has a "Remove other versions" button that keeps only the version you picked and deletes the others' files (files other models still use are kept); the version menu marks the downloaded versions with ✓.
   **新增：AI 影音工作室：移除其他版本**——模型庫入面，下載咗幾個版本嘅模型會有「移除其他版本」掣，只留低你揀緊嗰個，其他版本嘅檔刪走（其他模型用緊嘅共用檔會留低）；版本選單會用 ✓ 標明邊幾個已經下載。
