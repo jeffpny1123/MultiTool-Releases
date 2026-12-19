@@ -463,6 +463,10 @@ This repository only hosts release files; the source code is private.
 
 ## Changelog 更新紀錄
 
+### v0.3.39
+- **New: AI Video Studio: reference library** — store motion / camera reference clips by category (Battle, Dialogue, Chase, Emotion, Daily life, Scenery camera; add your own), shared by all projects. Add your own videos, a folder, generated clips or drag files in, then pick up to 5 seconds; clips are scaled to 480p and the originals are untouched. Search YouTube / Bilibili and download (up to 720p) with yt-dlp. In multi-reference mode the studio can pick the best clip for the prompt before generating (text AI, or category and tag matching) and adds a line telling H3 to follow only its motion and camera; you can remove or change both.
+  **新增：AI 影音工作室：參考庫**——分類存放動作／運鏡參考片（戰鬥、對話、追逐、情感、日常、場景運鏡，可以自己加），全部專案共用。可以加自己嘅片、成個資料夾、之前生成嘅片或者直接拖入嚟，再揀最多 5 秒；會縮細做 480p，原檔唔會郁。可以用 yt-dlp 搜尋 YouTube／Bilibili 再下載（最高 720p）。多參考模式生成前可以按提示詞自動揀最啱嘅片（用文字 AI，冇就用分類同標籤配對），仲會喺提示詞加一句叫 H3 只參考動作同鏡頭；兩樣都可以自己移除或者改。
+
 ### v0.3.38
 - **Fix: AI Video Studio: MiniMax H3 all-black videos** — ComfyUI currently produces all-black videos with the plain bf16 main models (unfixed ComfyUI issue #15563). The model library marks these two main models as unable to run and won't start a generation with them, pointing you to int8_convrot; unpruned main models no longer use the speed LoRA (also all black) and run in full mode.
   **修正：AI 影音工作室：MiniMax H3 出全黑片**——ComfyUI 而家用未壓縮 bf16 主檔會出全黑片（ComfyUI 未修好嘅問題 #15563）。模型庫會標明呢兩個主檔行唔到，揀咗都唔會開始生成，會叫你轉 int8_convrot；未刪減主檔唔再用加速 LoRA（都會全黑），自動用完整模式。
