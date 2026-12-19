@@ -463,6 +463,12 @@ This repository only hosts release files; the source code is private.
 
 ## Changelog 更新紀錄
 
+### v0.3.38
+- **Fix: AI Video Studio: MiniMax H3 all-black videos** — ComfyUI currently produces all-black videos with the plain bf16 main models (unfixed ComfyUI issue #15563). The model library marks these two main models as unable to run and won't start a generation with them, pointing you to int8_convrot; unpruned main models no longer use the speed LoRA (also all black) and run in full mode.
+  **修正：AI 影音工作室：MiniMax H3 出全黑片**——ComfyUI 而家用未壓縮 bf16 主檔會出全黑片（ComfyUI 未修好嘅問題 #15563）。模型庫會標明呢兩個主檔行唔到，揀咗都唔會開始生成，會叫你轉 int8_convrot；未刪減主檔唔再用加速 LoRA（都會全黑），自動用完整模式。
+- **Fix: AI Video Studio: int8_convrot on AMD graphics** — int8_convrot main models and text encoders run on AMD (ROCm) too, no longer marked as needing NVIDIA; AMD computers pick int8_convrot automatically.
+  **修正：AI 影音工作室：AMD 顯示卡用得 int8_convrot**——int8_convrot 主檔同文字編碼器喺 AMD（ROCm）都行到，唔再寫要 NVIDIA；你部機係 AMD 嘅話自動揀 int8_convrot。
+
 ### v0.3.37
 - **New: AI Video Studio: generation timer** — a video being generated shows the elapsed time, updated every second; finished or failed ones show how long they took.
   **新增：AI 影音工作室：生成計時**——生成緊嘅片會每秒顯示已經用咗幾耐；完成或者失敗咗會顯示總共用咗幾耐。
