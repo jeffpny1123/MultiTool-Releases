@@ -463,6 +463,14 @@ This repository only hosts release files; the source code is private.
 
 ## Changelog 更新紀錄
 
+### v0.3.37
+- **New: AI Video Studio: generation timer** — a video being generated shows the elapsed time, updated every second; finished or failed ones show how long they took.
+  **新增：AI 影音工作室：生成計時**——生成緊嘅片會每秒顯示已經用咗幾耐；完成或者失敗咗會顯示總共用咗幾耐。
+- **Fix: AI Video Studio: MiniMax H3 "shape mismatch" on AMD graphics** — longer videos or many reference pictures failed on AMD (ROCm) with "shape mismatch … cannot be broadcast" (known ComfyUI issue #16604). The studio's own ComfyUI is now fixed automatically before it starts (following ComfyUI PR #16712, same results), with the original file kept as model.py.orig; a ComfyUI folder you chose yourself is not changed.
+  **修正：AI 影音工作室：MiniMax H3 喺 AMD 顯示卡出 shape mismatch**——長啲嘅片或者多參考圖喺 AMD（ROCm）會出「shape mismatch … cannot be broadcast」（ComfyUI 已知問題 #16604）。工作室自己嘅 ComfyUI 啟動前會自動修正（跟 ComfyUI PR #16712，結果一樣），原本個檔備份做 model.py.orig；你自己揀嘅 ComfyUI 資料夾唔會改。
+- **Fix: AI Video Studio: whether a model runs on Ryzen AI Max** — corrected from real tests: for example 64 GB graphics + 64 GB RAM running unpruned bf16 with the bf16 text encoder now shows "Possible" (borrows shared memory) instead of "Can't run".
+  **修正：AI 影音工作室：Ryzen AI Max 行唔行到判斷**——按實測改正：例如 64 GB 顯示卡 ＋ 64 GB RAM 跑未刪減 bf16 ＋ bf16 文字編碼器會顯示「勉強」（要借共用記憶體），唔再寫行唔到。
+
 ### v0.3.36
 - **Update: AI Video Studio: model library tabs** — the model library has a tab for each of the studio's seven steps (script, characters, storyboard, keyframes, image to video, sound, editing), each listing the models it uses.
   **更新：AI 影音工作室：模型庫分頁**——模型庫跟返工作室七個步驟分頁（劇本、角色、分鏡、關鍵幀、圖生影片、聲音、剪接），每步列出用得着嘅模型。
