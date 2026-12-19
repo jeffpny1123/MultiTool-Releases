@@ -463,6 +463,16 @@ This repository only hosts release files; the source code is private.
 
 ## Changelog 更新紀錄
 
+### v0.3.36
+- **Update: AI Video Studio: model library tabs** — the model library has a tab for each of the studio's seven steps (script, characters, storyboard, keyframes, image to video, sound, editing), each listing the models it uses.
+  **更新：AI 影音工作室：模型庫分頁**——模型庫跟返工作室七個步驟分頁（劇本、角色、分鏡、關鍵幀、圖生影片、聲音、剪接），每步列出用得着嘅模型。
+- **Update: AI Video Studio: MiniMax H3 main model and text encoder picked separately** — the main model and the text encoder (nvfp4, int8, bf16) are picked and downloaded separately; after you pick the main model it recommends a text encoder with the reason, and shows how much graphics memory and RAM the combination needs. Your earlier choice carries over with no new download.
+  **更新：AI 影音工作室：MiniMax H3 主檔同文字編碼器分開揀**——模型主檔同文字編碼器（nvfp4、int8、bf16）分開揀同下載；揀完主檔會推薦文字編碼器同講原因，仲顯示成個組合要幾多顯示卡記憶體同 RAM。之前揀好嘅會自動轉過嚟，唔使重新下載。
+- **Update: AI Video Studio: RAM counted when checking if a model runs** — checking whether your computer can run a model now counts how much RAM Windows has left; integrated graphics such as Ryzen AI Max with a large BIOS memory split are recognised, and the reason is stated correctly (for example "Not enough RAM: Windows has 32 GB left").
+  **更新：AI 影音工作室：行唔行到計埋 RAM**——判斷你部機行唔行到會計埋 Windows 剩返幾多 RAM；Ryzen AI Max 之類喺 BIOS 分咗大份記憶體俾顯示卡都認得係內顯，原因會寫啱（例如「RAM 唔夠：Windows 得返 32 GB」）。
+- **Fix: AI Video Studio: a dropped ComfyUI connection no longer fails the job** — if the live connection drops, it keeps waiting for the result and reconnects; if ComfyUI has actually stopped, it says why (for example not enough memory) and what to do.
+  **修正：AI 影音工作室：ComfyUI 連線斷咗唔再即刻失敗**——即時連線斷咗會繼續等結果同自動接返；ComfyUI 真係停咗就講原因（例如記憶體唔夠）同點做。
+
 ### v0.3.35
 - **Update: ChatGPT (Codex) default model** — if you have never picked a version, ChatGPT now uses GPT-6.2-Astra with "low" thinking by default, for faster replies and less usage; versions and thinking levels you picked stay as they are.
   **更新：ChatGPT（Codex）預設模型**——未揀過版本嘅話，ChatGPT 預設用 GPT-6.2-Astra、思考程度「低」，回覆快啲、慳用量；你揀過嘅版本同思考程度唔會改。
