@@ -463,6 +463,10 @@ This repository only hosts release files; the source code is private.
 
 ## Changelog 更新紀錄
 
+### v0.3.43
+- **New: AI Video Studio: Memory guard** — when another app, such as a game, suddenly needs a lot of graphics memory while a video is being generated, generation pauses before the memory runs out. If that isn't enough, the finished steps are kept and ComfyUI is closed to free the memory; when the other app is closed, generation continues by itself from the saved step, even if you closed Rabi Toolkit in between. On by default, with a button at the top. Works with the ComfyUI on this PC started by the app and a graphics card with 4 GB or more of its own memory; Wan starts over after its memory is freed. A game that is already open before you start generating may not be detected.
+  **新增：AI 影音工作室：記憶體防線**——生成緊片嗰陣，其他程式（例如遊戲）突然要大量顯示記憶體，就會喺爆之前自動暫停。仲係唔夠就留低做好嘅步數，閂咗 ComfyUI 騰返記憶體；閂咗嗰個程式之後，會自動由存檔嗰步繼續，中途閂過拉比工具箱都得。預設開，頂部有掣可以隨時開關。要用程式自己開嘅本機 ComfyUI，同埋有 4 GB 或以上專用記憶體嘅顯示卡；Wan 騰空之後要重頭嚟。開始生成之前已經開住嘅遊戲未必偵測到。
+
 ### v0.3.42
 - **Fix: AI Video Studio: all-black MiniMax H3 videos after a graphics card crash** — saved steps are now checked. If a step comes out with broken values, generation stops right away instead of carrying on for hours, the good steps are kept, and you can continue from there; broken steps saved by an earlier version are redone. An all-black result is no longer marked as done: every step is kept and only the final decoding is repeated. Steps are also written fully to disk, so they survive a PC crash. Needs the ComfyUI on this PC started by the app.
   **修正：AI 影音工作室：顯示卡死機之後 MiniMax H3 出全黑片**——每步存檔而家會檢查。有一步嘅數值壞咗就即刻停，唔會再做幾個鐘先發現係黑片；之前好嘅步數會留低，可以由嗰度繼續，舊版存低嘅壞步數會重做。全黑嘅結果唔會再當完成：所有步數留低，只需要重做最後解碼。存檔亦會寫實落硬碟，成部機死機都仲喺度。要用程式自己開嘅本機 ComfyUI。
