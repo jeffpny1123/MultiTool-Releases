@@ -463,6 +463,10 @@ This repository only hosts release files; the source code is private.
 
 ## Changelog 更新紀錄
 
+### v0.3.41
+- **New: AI images: default art style** — the AI Image window and the AI Video Studio's keyframes, character images and scene images now use a hand-drawn Japanese TV animation style by default. ChatGPT gets the full art direction; local models (Z-Image, Illustrious) get a short version, with negative prompts where the model supports them. Both versions can be edited or restored under "Edit style…". Turn it off with "Use default art style", per project in the studio. It is also on for existing projects: turn it off for live-action or other styles.
+  **新增：AI 出圖：預設畫風**——「AI 製圖」視窗，同 AI 影音工作室嘅關鍵幀、角色圖、場景圖，而家預設用日系手繪電視動畫畫風。ChatGPT 會用全文；本機模型（Z-Image、Illustrious）用精簡版，支援負面提示詞嘅模型會一齊用埋。兩個版本都可以喺「改畫風…」改或者還原。唔想用就取消「套用預設畫風」，工作室係每個專案分開記。舊專案都會預設開咗：真人或者其他畫風嘅專案記得取消。
+
 ### v0.3.40
 - **New: AI Video Studio: pause and continue** — a video being generated has a Pause button, on its card and in the queue; paused time isn't counted. MiniMax H3 now saves its progress after every step, so you can continue after closing the app, losing the connection to ComfyUI or a ComfyUI crash: a paused video stays paused when you reopen the app, one that was generating carries on by itself, and a failed one shows "Continue from step 9/20". At most the unfinished step is lost. Needs the ComfyUI on this PC started by the app; Wan can be paused but starts over after closing the app. No Python packages are installed and ComfyUI's own files aren't changed.
   **新增：AI 影音工作室：暫停、繼續**——生成緊嘅片可以暫停（喺張卡或者工作佇列），暫停嘅時間唔計入用時。MiniMax H3 每行完一步會自動存檔，閂咗程式、同 ComfyUI 斷線或者 ComfyUI 閃退之後都可以繼續：暫停咗嘅開返仍然係暫停，生成緊嘅會自動繼續，失敗嘅會有「由第 9/20 步繼續」。最多蝕咗未做完嗰步。要用程式自己開嘅本機 ComfyUI；Wan 可以暫停，但閂咗程式就要重頭嚟。唔會裝任何 Python 套件，亦唔會改 ComfyUI 嘅檔案。
