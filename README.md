@@ -463,6 +463,12 @@ This repository only hosts release files; the source code is private.
 
 ## Changelog 更新紀錄
 
+### v0.3.42
+- **Fix: AI Video Studio: all-black MiniMax H3 videos after a graphics card crash** — saved steps are now checked. If a step comes out with broken values, generation stops right away instead of carrying on for hours, the good steps are kept, and you can continue from there; broken steps saved by an earlier version are redone. An all-black result is no longer marked as done: every step is kept and only the final decoding is repeated. Steps are also written fully to disk, so they survive a PC crash. Needs the ComfyUI on this PC started by the app.
+  **修正：AI 影音工作室：顯示卡死機之後 MiniMax H3 出全黑片**——每步存檔而家會檢查。有一步嘅數值壞咗就即刻停，唔會再做幾個鐘先發現係黑片；之前好嘅步數會留低，可以由嗰度繼續，舊版存低嘅壞步數會重做。全黑嘅結果唔會再當完成：所有步數留低，只需要重做最後解碼。存檔亦會寫實落硬碟，成部機死機都仲喺度。要用程式自己開嘅本機 ComfyUI。
+- **Fix: AI Video Studio: more memory left for Windows** — on AMD PCs with built-in graphics and 32 GB or more of dedicated graphics memory (such as Ryzen AI Max), ComfyUI now leaves 4 GB free for Windows and the display driver, to lower the chance of running out of memory and a black screen.
+  **修正：AI 影音工作室：留多啲記憶體畀 Windows**——內置顯示卡而且分咗 32 GB 或以上專用顯示記憶體嘅 AMD 電腦（例如 Ryzen AI Max），ComfyUI 會預留 4 GB 畀 Windows 同顯示驅動，減低爆記憶體同黑畫面嘅機會。
+
 ### v0.3.41
 - **New: AI images: default art style** — the AI Image window and the AI Video Studio's keyframes, character images and scene images now use a hand-drawn Japanese TV animation style by default. ChatGPT gets the full art direction; local models (Z-Image, Illustrious) get a short version, with negative prompts where the model supports them. Both versions can be edited or restored under "Edit style…". Turn it off with "Use default art style", per project in the studio. It is also on for existing projects: turn it off for live-action or other styles.
   **新增：AI 出圖：預設畫風**——「AI 製圖」視窗，同 AI 影音工作室嘅關鍵幀、角色圖、場景圖，而家預設用日系手繪電視動畫畫風。ChatGPT 會用全文；本機模型（Z-Image、Illustrious）用精簡版，支援負面提示詞嘅模型會一齊用埋。兩個版本都可以喺「改畫風…」改或者還原。唔想用就取消「套用預設畫風」，工作室係每個專案分開記。舊專案都會預設開咗：真人或者其他畫風嘅專案記得取消。
