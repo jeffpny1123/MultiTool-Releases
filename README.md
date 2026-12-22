@@ -463,6 +463,12 @@ This repository only hosts release files; the source code is private.
 
 ## Changelog 更新紀錄
 
+### v0.3.40
+- **New: AI Video Studio: pause and continue** — a video being generated has a Pause button, on its card and in the queue; paused time isn't counted. MiniMax H3 now saves its progress after every step, so you can continue after closing the app, losing the connection to ComfyUI or a ComfyUI crash: a paused video stays paused when you reopen the app, one that was generating carries on by itself, and a failed one shows "Continue from step 9/20". At most the unfinished step is lost. Needs the ComfyUI on this PC started by the app; Wan can be paused but starts over after closing the app. No Python packages are installed and ComfyUI's own files aren't changed.
+  **新增：AI 影音工作室：暫停、繼續**——生成緊嘅片可以暫停（喺張卡或者工作佇列），暫停嘅時間唔計入用時。MiniMax H3 每行完一步會自動存檔，閂咗程式、同 ComfyUI 斷線或者 ComfyUI 閃退之後都可以繼續：暫停咗嘅開返仍然係暫停，生成緊嘅會自動繼續，失敗嘅會有「由第 9/20 步繼續」。最多蝕咗未做完嗰步。要用程式自己開嘅本機 ComfyUI；Wan 可以暫停，但閂咗程式就要重頭嚟。唔會裝任何 Python 套件，亦唔會改 ComfyUI 嘅檔案。
+- **New: AI Video Studio: Game mode** — turn it on or off at any time, even while generating: generation pauses briefly between small pieces of work and gets a lower priority, leaving about half of the graphics card for your game and taking about twice as long. The model stays in graphics memory.
+  **新增：AI 影音工作室：遊戲模式**——隨時開關，生成途中都得：生成會做一陣休息一陣，兼調低優先權，大約讓一半顯示卡俾遊戲，生成時間大約長一倍。模型仍然會佔住顯示卡記憶體。
+
 ### v0.3.39
 - **New: AI Video Studio: reference library** — store motion / camera reference clips by category (Battle, Dialogue, Chase, Emotion, Daily life, Scenery camera; add your own), shared by all projects. Add your own videos, a folder, generated clips or drag files in, then pick up to 5 seconds; clips are scaled to 480p and the originals are untouched. Search YouTube / Bilibili and download (up to 720p) with yt-dlp. In multi-reference mode the studio can pick the best clip for the prompt before generating (text AI, or category and tag matching) and adds a line telling H3 to follow only its motion and camera; you can remove or change both.
   **新增：AI 影音工作室：參考庫**——分類存放動作／運鏡參考片（戰鬥、對話、追逐、情感、日常、場景運鏡，可以自己加），全部專案共用。可以加自己嘅片、成個資料夾、之前生成嘅片或者直接拖入嚟，再揀最多 5 秒；會縮細做 480p，原檔唔會郁。可以用 yt-dlp 搜尋 YouTube／Bilibili 再下載（最高 720p）。多參考模式生成前可以按提示詞自動揀最啱嘅片（用文字 AI，冇就用分類同標籤配對），仲會喺提示詞加一句叫 H3 只參考動作同鏡頭；兩樣都可以自己移除或者改。
